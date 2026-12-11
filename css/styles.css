@@ -279,6 +279,20 @@ body::after {
 .polaroid:hover { transform: rotate(0deg) scale(1.03); box-shadow: 0 4px 8px rgba(0,0,0,.08), 0 28px 60px rgba(60,20,20,.25); }
 .polaroid .img { aspect-ratio: 1 / 1; overflow: hidden; background: #eee; }
 .polaroid .img img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.92) contrast(1.03); }
+.polaroid.ancho { width: 380px; }
+.polaroid.ancho .img { aspect-ratio: 4 / 3; }
+.polaroid.alto .img { aspect-ratio: 4 / 5; }
+.polaroid.has-photo { cursor: zoom-in; }
+.ch-photo.pair { align-items: flex-start; }
+.ch-photo.pair .polaroid { width: 230px; }
+.ch-photo.pair .polaroid + .polaroid { margin: 70px 0 0 -50px; }
+.ch-photo.pair .polaroid:hover { z-index: 2; }
+.ph.nota {
+  background: repeating-linear-gradient(transparent 0 27px, rgba(201,79,109,.16) 27px 28px), #fffdf5;
+  color: var(--wine); gap: .2rem; text-align: center; padding: 1rem;
+}
+.ph.nota b { font-family: var(--script); font-weight: 400; font-size: 4.2rem; line-height: 1; }
+.ph.nota span { font-family: var(--hand); font-size: 1.5rem; color: var(--rose); }
 .polaroid figcaption { font-family: var(--hand); font-size: 1.45rem; text-align: center; color: #444; padding: .5rem 0 .8rem; }
 .polaroid .tape {
   position: absolute; top: -14px; left: 50%; width: 96px; height: 28px; margin-left: -48px;
@@ -338,7 +352,7 @@ body::after {
     repeating-linear-gradient(90deg, rgba(120,80,50,.035) 0 2px, transparent 2px 7px),
     #eadccb;
 }
-.table { position: relative; max-width: 1100px; height: 760px; margin: 0 auto; }
+.table { position: relative; max-width: 1100px; height: 900px; margin: 0 auto; }
 .table .polaroid {
   position: absolute; width: 230px; cursor: grab; touch-action: none; user-select: none;
   transition: box-shadow .3s ease;
@@ -346,6 +360,7 @@ body::after {
 .table .polaroid:hover { transform: rotate(var(--r)) scale(1.04); }
 .table .polaroid.dragging { cursor: grabbing; box-shadow: 0 40px 80px rgba(60,20,20,.35); transform: rotate(0) scale(1.08); transition: none; }
 .table .polaroid figcaption { font-size: 1.3rem; }
+.table .polaroid.ancho { width: 300px; }
 
 .lightbox {
   position: fixed; inset: 0; z-index: 1200;
@@ -354,9 +369,12 @@ body::after {
   opacity: 0; visibility: hidden; transition: opacity .4s, visibility .4s;
 }
 .lightbox.show { opacity: 1; visibility: visible; }
-.lightbox .polaroid { width: min(520px, 88vw); --r: 0deg; transform: scale(.85); transition: transform .5s cubic-bezier(.3,1.4,.5,1); }
+.lightbox .polaroid { width: auto; max-width: min(1000px, 92vw); --r: 0deg; cursor: zoom-out; transform: scale(.85); transition: transform .5s cubic-bezier(.3,1.4,.5,1); }
 .lightbox.show .polaroid { transform: scale(1); }
 .lightbox .polaroid figcaption { font-size: 2rem; }
+.lightbox .polaroid .img { aspect-ratio: auto; }
+.lightbox .polaroid .img img { width: auto; height: auto; max-width: 100%; max-height: 74vh; margin: 0 auto; }
+.lightbox .polaroid .tape { display: none; }
 
 /* =========================================================
    6. FRASCO
@@ -538,8 +556,11 @@ body::after {
   .ch-knot { left: 14px; top: 0; margin: 0 0 0 -17px; }
   .ch-photo { justify-content: flex-start; }
   .polaroid { width: 260px; }
-  .table { height: 1150px; }
-  .table .polaroid { width: 160px; padding: 9px 9px 0; }
+  .table { height: 1250px; }
+  .table .polaroid, .table .polaroid.ancho { width: 160px; padding: 9px 9px 0; }
+  .polaroid.ancho { width: 300px; }
+  .ch-photo.pair .polaroid { width: 165px; }
+  .ch-photo.pair .polaroid + .polaroid { margin: 50px 0 0 -30px; }
   .table .polaroid figcaption { font-size: 1.05rem; }
   .counter div { min-width: 92px; }
   .counter b { font-size: 2.4rem; }

@@ -27,12 +27,25 @@ const DATA = {
   // ---------- LÍNEA DE TIEMPO (el hilo rojo) ----------
   capitulos: [
     {
+      etiqueta: "Prólogo",
+      fecha: "Mucho antes de todo",
+      titulo: "Antes de conocernos",
+      texto:
+        "Una niña de flequillo y un niño con toga y una rosa en el pecho. " +
+        "Ninguno de los dos lo sabía todavía, pero el hilo rojo ya los estaba esperando.",
+      fotos: [
+        { foto: "fotos/reyna-nina.jpg", pos: "50% 30%", pie: "Reyna" },
+        { foto: "fotos/marcos-nino.jpg", pos: "50% 20%", pie: "Marcos" },
+      ],
+    },
+    {
       fecha: "2007",
       titulo: "Dos amigos en el colegio",
       texto:
         "Nos conocimos en el colegio. Éramos solo amigos… o eso creíamos. " +
         "Ninguno de los dos sabía que el hilo rojo ya estaba atado.",
       foto: "",
+      nota: "2007", notaSub: "dos amigos en el colegio",
       pie: "donde todo empezó",
     },
     {
@@ -42,6 +55,7 @@ const DATA = {
         "Terminamos la escuela y la vida nos llevó por caminos distintos. Nos distanciamos. " +
         "Pero el hilo rojo puede estirarse, enredarse… y nunca romperse.",
       foto: "",
+      nota: "…", notaSub: "el hilo nunca se soltó",
       pie: "lejos, pero no tanto",
     },
     {
@@ -50,8 +64,8 @@ const DATA = {
       texto:
         "Dejamos de ser amigos para ser novios. Ese día empezó la mejor decisión de mi vida, " +
         "y todavía la sigo tomando todos los días.",
-      foto: "",
-      pie: "el comienzo de nosotros",
+      foto: "fotos/mayo-2011.jpg", pos: "50% 25%",
+      pie: "mayo 2011, recién novios",
     },
     {
       fecha: "12 de diciembre",
@@ -59,8 +73,8 @@ const DATA = {
       texto:
         "La amiga del colegio, la novia de 2011, se convirtió en mi esposa. " +
         "Ese día prometí quererte toda la vida, y es la promesa más fácil que he cumplido.",
-      foto: "",
-      pie: "sí, para siempre",
+      foto: "fotos/boda.jpg", pos: "50% 40%",
+      pie: "M & R, para siempre",
     },
     {
       fecha: "2020",
@@ -68,8 +82,8 @@ const DATA = {
       texto:
         "Llegamos a nuestra casita. No es grande ni perfecta, pero es nuestra, " +
         "y se volvió hogar desde el primer día porque tú estás en ella.",
-      foto: "",
-      pie: "nuestro lugar en el mundo",
+      foto: "fotos/mascarillas.jpg", formato: "ancho",
+      pie: "noches de spa en casa",
     },
     {
       fecha: "Lo mejor de lo mejor",
@@ -77,8 +91,8 @@ const DATA = {
       texto:
         "Gian y Andrea, que son lo mejor de los dos, y tres perros, porque el amor ya no nos cabía. " +
         "Una casa llena de ruido, de pelos y de risas. No la cambiaría por nada.",
-      foto: "",
-      pie: "2 + 2 + 3",
+      foto: "fotos/familia-navidad.jpg", formato: "ancho", pos: "50% 45%",
+      pie: "los cuatro (+3 perros)",
     },
     {
       fecha: "Hoy",
@@ -86,7 +100,7 @@ const DATA = {
       texto:
         "Casi veinte años desde que te conocí y todavía me ganas el corazón cada día. " +
         "Lo mejor de nuestra historia aún no está escrito.",
-      foto: "",
+      foto: "fotos/playa.jpg", formato: "ancho",
       pie: "continuará",
     },
   ],
@@ -107,14 +121,14 @@ const DATA = {
 
   // ---------- GALERÍA ----------
   galeria: [
-    { foto: "", pie: "en el colegio" },
-    { foto: "", pie: "novios" },
-    { foto: "", pie: "la boda" },
-    { foto: "", pie: "mi Reyna" },
-    { foto: "", pie: "Gian y Andrea" },
-    { foto: "", pie: "la manada" },
-    { foto: "", pie: "nuestra casita" },
-    { foto: "", pie: "nosotros" },
+    { foto: "fotos/noche-antorcha.jpg", pos: "50% 40%", pie: "nuestros primeros años" },
+    { foto: "fotos/marzo-2012.jpg", pos: "50% 45%", pie: "marzo 2012, recién novios" },
+    { foto: "fotos/selfie-bn.jpg", formato: "ancho", pie: "tú y yo" },
+    { foto: "fotos/noche-flores.jpg", pos: "50% 45%", pie: "esa noche de flores" },
+    { foto: "fotos/esperando-andrea.jpg", formato: "alto", pos: "50% 20%", pie: "esperando a Andrea" },
+    { foto: "fotos/primer-abrazo.jpg", formato: "alto", pos: "50% 45%", pie: "hola, Andrea" },
+    { foto: "fotos/dulce-espera.jpg", formato: "alto", pos: "50% 15%", pie: "dulce espera" },
+    { foto: "fotos/mama.jpg", formato: "alto", pos: "50% 30%", pie: "Andrea y mamá" },
   ],
 
   // ---------- FRASCO DE RAZONES ----------

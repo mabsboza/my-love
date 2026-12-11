@@ -12,18 +12,30 @@
     ["#f6e3c8", "#e6c7a1"], ["#dfd6ea", "#c9b9d6"], ["#f3d3cf", "#e0a9a9"],
   ];
 
-  function photo(src, alt, i = 0) {
-    if (src) return `<img src="${src}" alt="${alt || ""}" loading="lazy">`;
+  // o = { foto, pie, pos, formato: "ancho" | "alto", nota, notaSub }
+  function photo(o, i = 0, full = false) {
+    if (o.foto) {
+      const pos = !full && o.pos ? ` style="object-position:${o.pos}"` : "";
+      return `<img src="${o.foto}" alt="${o.pie || ""}" loading="lazy"${pos}>`;
+    }
+    if (o.nota) return `<div class="ph nota"><b>${o.nota}</b><span>${o.notaSub || ""}</span></div>`;
     const [c1, c2] = PALETTES[i % PALETTES.length];
     return `<div class="ph" style="--c1:${c1};--c2:${c2}">${CAMERA}<span>tu foto aquí</span></div>`;
   }
-  function polaroid(src, caption, i, rot) {
-    return `<figure class="polaroid" style="--r:${rot}deg">
+  function polaroid(o, i, rot, full = false) {
+    const fmt = !full && o.formato ? " " + o.formato : "";
+    return `<figure class="polaroid${fmt}${o.foto ? " has-photo" : ""}" style="--r:${rot}deg">
       <div class="tape"></div>
-      <div class="img">${photo(src, caption, i)}</div>
-      <figcaption>${caption || ""}</figcaption>
+      <div class="img">${photo(o, i, full)}</div>
+      <figcaption>${o.pie || ""}</figcaption>
     </figure>`;
   }
+  const lb = $("#lightbox"), lbIn = $("#lightbox-inner");
+  function openLightbox(o, i) {
+    lbIn.innerHTML = polaroid(o, i, 0, true);
+    lb.classList.add("show");
+  }
+  lb.addEventListener("click", () => lb.classList.remove("show"));
 
   /* ---------------- textos base ---------------- */
   $("#env-to").textContent = D.sobre.titulo;
@@ -125,18 +137,24 @@
      3. LÍNEA DE TIEMPO + HILO ROJO
      ========================================================= */
   const timeline = $("#timeline");
+  let chapterNum = 0;
   D.capitulos.forEach((c, i) => {
     const art = document.createElement("article");
     art.className = "chapter";
+    const fotos = c.fotos || [c];
+    const label = c.etiqueta || `Capítulo ${toRoman(++chapterNum)}`;
     art.innerHTML = `
       <span class="ch-knot">♥</span>
-      <div class="ch-photo">${polaroid(c.foto, c.pie, i, i % 2 ? 4 : -4)}</div>
+      <div class="ch-photo${fotos.length > 1 ? " pair" : ""}">${fotos.map((f, k) => polaroid(f, i + k, (i % 2 ? 4 : -4) * (k ? -1 : 1))).join("")}</div>
       <div class="ch-text">
-        <span class="ch-num">Capítulo ${toRoman(i + 1)}</span>
+        <span class="ch-num">${label}</span>
         <div class="ch-date">${c.fecha}</div>
         <h3>${c.titulo}</h3>
         <p>${c.texto}</p>
       </div>`;
+    art.querySelectorAll(".polaroid").forEach((el, k) => {
+      if (fotos[k].foto) el.addEventListener("click", () => openLightbox(fotos[k], i + k));
+    });
     timeline.appendChild(art);
   });
 
@@ -226,7 +244,7 @@
      5. GALERÍA — fotos sobre la mesa
      ========================================================= */
   (function gallery() {
-    const table = $("#photo-table"), lb = $("#lightbox"), lbIn = $("#lightbox-inner");
+    const table = $("#photo-table");
     let z = 10;
     function layout() {
       const mobile = innerWidth < 760;
@@ -235,15 +253,16 @@
       const cw = W / cols, rows = Math.ceil(D.galeria.length / cols), rh = H / rows;
       table.querySelectorAll(".polaroid").forEach((el, i) => {
         const col = i % cols, row = Math.floor(i / cols);
+        const inRow = Math.min(cols, D.galeria.length - row * cols);
         const w = el.offsetWidth, h = el.offsetHeight;
-        const x = col * cw + (cw - w) / 2 + (Math.random() - .5) * cw * .35;
+        const x = (cols - inRow) * cw / 2 + col * cw + (cw - w) / 2 + (Math.random() - .5) * cw * .15;
         const y = row * rh + (rh - h) / 2 + (Math.random() - .5) * rh * .3;
         el.style.left = Math.max(0, Math.min(W - w, x)) + "px";
         el.style.top = Math.max(0, Math.min(H - h, y)) + "px";
       });
     }
     D.galeria.forEach((g, i) => {
-      table.insertAdjacentHTML("beforeend", polaroid(g.foto, g.pie, i + 2, (Math.random() - .5) * 18));
+      table.insertAdjacentHTML("beforeend", polaroid(g, i + 2, (Math.random() - .5) * 18));
     });
     table.querySelectorAll(".polaroid").forEach((el, i) => {
       let sx, sy, ox, oy, moved = false;
@@ -262,13 +281,10 @@
       el.addEventListener("pointerup", () => {
         sx = null; el.classList.remove("dragging");
         if (!moved) {
-          const g = D.galeria[i];
-          lbIn.innerHTML = polaroid(g.foto, g.pie, i + 2, 0);
-          lb.classList.add("show");
+          if (D.galeria[i].foto) openLightbox(D.galeria[i], i + 2);
         }
       });
     });
-    lb.addEventListener("click", () => lb.classList.remove("show"));
     requestAnimationFrame(layout);
     let lw = innerWidth;
     addEventListener("resize", () => { if (Math.abs(innerWidth - lw) > 80) { lw = innerWidth; layout(); } });
