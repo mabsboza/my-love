@@ -53,10 +53,12 @@ const DATA = {
       titulo: "El hilo se estiró",
       texto:
         "Terminamos la escuela y la vida nos llevó por caminos distintos. Nos distanciamos. " +
-        "Pero el hilo rojo puede estirarse, enredarse… y nunca romperse.",
-      foto: "",
-      nota: "…", notaSub: "el hilo nunca se soltó",
-      pie: "lejos, pero no tanto",
+        "Pero el hilo rojo puede estirarse, enredarse… y nunca romperse. " +
+        "Un día volvimos a encontrarnos, todavía como amigos.",
+      fotos: [
+        { foto: "fotos/mayo-2011.jpg", pos: "50% 25%", pie: "solo amigos" },
+        { foto: "fotos/marzo-2012.jpg", pos: "50% 40%", pie: "todavía amigos" },
+      ],
     },
     {
       fecha: "15 de marzo de 2011",
@@ -64,8 +66,9 @@ const DATA = {
       texto:
         "Dejamos de ser amigos para ser novios. Ese día empezó la mejor decisión de mi vida, " +
         "y todavía la sigo tomando todos los días.",
-      foto: "fotos/mayo-2011.jpg", pos: "50% 25%",
-      pie: "mayo 2011, recién novios",
+      foto: "",
+      nota: "15 · 03", notaSub: "el día que todo cambió",
+      pie: "el comienzo de nosotros",
     },
     {
       fecha: "12 de diciembre",
@@ -82,8 +85,8 @@ const DATA = {
       texto:
         "Llegamos a nuestra casita. No es grande ni perfecta, pero es nuestra, " +
         "y se volvió hogar desde el primer día porque tú estás en ella.",
-      foto: "fotos/mascarillas.jpg", formato: "ancho",
-      pie: "noches de spa en casa",
+      foto: "fotos/casita.jpg", formato: "ancho", pos: "60% 50%",
+      pie: "nuestra casita amarilla",
     },
     {
       fecha: "Lo mejor de lo mejor",
@@ -91,8 +94,10 @@ const DATA = {
       texto:
         "Gian y Andrea, que son lo mejor de los dos, y tres perros, porque el amor ya no nos cabía. " +
         "Una casa llena de ruido, de pelos y de risas. No la cambiaría por nada.",
-      foto: "fotos/familia-navidad.jpg", formato: "ancho", pos: "50% 45%",
-      pie: "los cuatro (+3 perros)",
+      fotos: [
+        { foto: "fotos/familia-navidad.jpg", formato: "ancho", pos: "50% 45%", pie: "los cuatro" },
+        { foto: "fotos/perritos.jpg", formato: "alto", pos: "50% 45%", pie: "+ la manada" },
+      ],
     },
     {
       fecha: "Hoy",
@@ -122,7 +127,7 @@ const DATA = {
   // ---------- GALERÍA ----------
   galeria: [
     { foto: "fotos/noche-antorcha.jpg", pos: "50% 40%", pie: "nuestros primeros años" },
-    { foto: "fotos/marzo-2012.jpg", pos: "50% 45%", pie: "marzo 2012, recién novios" },
+    { foto: "fotos/mascarillas.jpg", formato: "ancho", pie: "noches de spa en casa" },
     { foto: "fotos/selfie-bn.jpg", formato: "ancho", pie: "tú y yo" },
     { foto: "fotos/noche-flores.jpg", pos: "50% 45%", pie: "esa noche de flores" },
     { foto: "fotos/esperando-andrea.jpg", formato: "alto", pos: "50% 20%", pie: "esperando a Andrea" },

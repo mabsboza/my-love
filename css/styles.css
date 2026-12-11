@@ -286,6 +286,8 @@ body::after {
 .ch-photo.pair { align-items: flex-start; }
 .ch-photo.pair .polaroid { width: 230px; }
 .ch-photo.pair .polaroid + .polaroid { margin: 70px 0 0 -50px; }
+.ch-photo.pair .polaroid.ancho { width: 300px; }
+.ch-photo.pair .polaroid.ancho + .polaroid { width: 190px; }
 .ch-photo.pair .polaroid:hover { z-index: 2; }
 .ph.nota {
   background: repeating-linear-gradient(transparent 0 27px, rgba(201,79,109,.16) 27px 28px), #fffdf5;
@@ -561,6 +563,8 @@ body::after {
   .polaroid.ancho { width: 300px; }
   .ch-photo.pair .polaroid { width: 165px; }
   .ch-photo.pair .polaroid + .polaroid { margin: 50px 0 0 -30px; }
+  .ch-photo.pair .polaroid.ancho { width: 200px; }
+  .ch-photo.pair .polaroid.ancho + .polaroid { width: 140px; }
   .table .polaroid figcaption { font-size: 1.05rem; }
   .counter div { min-width: 92px; }
   .counter b { font-size: 2.4rem; }
