@@ -6,136 +6,158 @@
    ========================================================== */
 
 const DATA = {
-  ella: "Mi amor",            // su nombre o como le dices
-  el: "Tu esposo",             // tu nombre
-  // Fecha en que empezó todo (año, mes, día, hora). Mes en número normal (12 = diciembre)
-  inicio: { anio: 2018, mes: 12, dia: 12, hora: 20, minuto: 0 },
-  fechaBoda: "12 · 12 · 2020", // texto libre que se muestra en la portada
+  ella: "Reyna",
+  el: "Marcos",
+  // El día que empezaron a ser novios (el contador cuenta desde aquí)
+  inicio: { anio: 2011, mes: 3, dia: 15, hora: 0, minuto: 0 },
+  conocidos: 2007,             // año en que se conocieron en el colegio
+  heroFecha: "amigos 2007 · novios 2011 · para siempre",
   cancion: "",                 // ej: "musica/nuestra-cancion.mp3" (opcional)
 
   sobre: {
-    titulo: "Para ti",
+    titulo: "Para mi Reyna",
     subtitulo: "Ábrelo despacito…",
   },
 
   carta_inicio:
-    "No tengo para llevarte a un restaurante elegante este año, " +
-    "pero tengo algo que vale más: cada recuerdo que hemos construido juntos. " +
-    "Así que te hice un lugar donde vivan para siempre. Bienvenida a nuestra historia.",
+    "Este año no puedo llevarte a un restaurante elegante, " +
+    "pero tengo algo que vale más: casi veinte años de recuerdos contigo. " +
+    "Así que te construí un lugar donde vivan para siempre. Bienvenida a nuestra historia.",
 
   // ---------- LÍNEA DE TIEMPO (el hilo rojo) ----------
   capitulos: [
     {
-      fecha: "Mes, 2018",
-      titulo: "El día que te vi por primera vez",
+      fecha: "2007",
+      titulo: "Dos amigos en el colegio",
       texto:
-        "Aquí va cómo se conocieron. El lugar, lo que llevaba puesto, lo primero que pensaste. " +
-        "Los detalles pequeños son los que más emocionan.",
+        "Nos conocimos en el colegio. Éramos solo amigos… o eso creíamos. " +
+        "Ninguno de los dos sabía que el hilo rojo ya estaba atado.",
       foto: "",
       pie: "donde todo empezó",
     },
     {
-      fecha: "Mes, 2018",
-      titulo: "Nuestra primera cita",
+      fecha: "Después del colegio",
+      titulo: "El hilo se estiró",
       texto:
-        "¿A dónde fueron? ¿Qué salió mal (o perfecto)? ¿Quién estaba más nervioso? " +
-        "Una anécdota graciosa aquí funciona increíble.",
+        "Terminamos la escuela y la vida nos llevó por caminos distintos. Nos distanciamos. " +
+        "Pero el hilo rojo puede estirarse, enredarse… y nunca romperse.",
       foto: "",
-      pie: "nervios y mariposas",
+      pie: "lejos, pero no tanto",
     },
     {
-      fecha: "Mes, 2019",
-      titulo: "El primer 'te amo'",
+      fecha: "15 de marzo de 2011",
+      titulo: "El día que fuimos 'nosotros'",
       texto:
-        "El momento en que alguno de los dos lo dijo. Dónde estaban y qué respondió el otro.",
+        "Dejamos de ser amigos para ser novios. Ese día empezó la mejor decisión de mi vida, " +
+        "y todavía la sigo tomando todos los días.",
       foto: "",
-      pie: "tres palabras",
+      pie: "el comienzo de nosotros",
     },
     {
-      fecha: "Mes, 2019",
-      titulo: "Nuestro primer viaje",
+      fecha: "12 de diciembre",
+      titulo: "Te elegí para siempre",
       texto:
-        "Un viaje, una aventura o incluso una escapada de un día que los marcó.",
+        "La amiga del colegio, la novia de 2011, se convirtió en mi esposa. " +
+        "Ese día prometí quererte toda la vida, y es la promesa más fácil que he cumplido.",
       foto: "",
-      pie: "contigo, cualquier lugar",
+      pie: "sí, para siempre",
     },
     {
-      fecha: "12 · 12 · 2020",
-      titulo: "El día que dijimos 'sí'",
+      fecha: "2020",
+      titulo: "Nuestra casita",
       texto:
-        "La boda. Lo que sentiste al verla. Una frase de los votos, si la recuerdas.",
+        "Llegamos a nuestra casita. No es grande ni perfecta, pero es nuestra, " +
+        "y se volvió hogar desde el primer día porque tú estás en ella.",
       foto: "",
-      pie: "para siempre empezó aquí",
+      pie: "nuestro lugar en el mundo",
+    },
+    {
+      fecha: "Lo mejor de lo mejor",
+      titulo: "La familia que hicimos",
+      texto:
+        "Gian y Andrea, que son lo mejor de los dos, y tres perros, porque el amor ya no nos cabía. " +
+        "Una casa llena de ruido, de pelos y de risas. No la cambiaría por nada.",
+      foto: "",
+      pie: "2 + 2 + 3",
     },
     {
       fecha: "Hoy",
       titulo: "Y lo que falta por escribir…",
       texto:
-        "Todo lo que han superado juntos y todo lo que sueñas para lo que viene.",
+        "Casi veinte años desde que te conocí y todavía me ganas el corazón cada día. " +
+        "Lo mejor de nuestra historia aún no está escrito.",
       foto: "",
       pie: "continuará",
     },
   ],
 
   // ---------- CONSTELACIÓN: pequeños momentos ----------
-  // Cada estrella es un recuerdo corto. Ideal: 10 estrellas.
   estrellas: [
-    "Esa vez que nos reímos tanto que nos dolió la panza.",
-    "La primera canción que dedicamos.",
-    "Tu cara cuando probaste mi comida por primera vez.",
-    "Ese abrazo en el aeropuerto / terminal / estación.",
-    "La noche que hablamos hasta que salió el sol.",
-    "Nuestro chiste interno que nadie más entiende.",
-    "Cuando me cuidaste estando enfermo.",
-    "El día que adoptamos / compramos / armamos algo juntos.",
-    "Ese baile en la cocina sin música.",
-    "La primera vez que dijimos 'nuestra casa'.",
+    "Esos días en el colegio, cuando éramos solo amigos y no sabíamos nada.",
+    "Los años en que estuvimos lejos y el hilo rojo nunca se soltó.",
+    "El 15 de marzo de 2011.",
+    "Verte el día de nuestra boda.",
+    "La primera vez que tuve a Gian en mis brazos.",
+    "La primera vez que tuve a Andrea en mis brazos.",
+    "La primera noche en nuestra casita.",
+    "Los tres perros recibiéndonos en la puerta como si volviéramos de la guerra.",
+    "Las mañanas caóticas: niños, perros… y tú en medio de todo, sosteniéndolo.",
+    "Cada noche que me duermo a tu lado.",
   ],
 
   // ---------- GALERÍA ----------
   galeria: [
-    { foto: "", pie: "nosotros" },
-    { foto: "", pie: "ese verano" },
-    { foto: "", pie: "tu sonrisa" },
+    { foto: "", pie: "en el colegio" },
+    { foto: "", pie: "novios" },
     { foto: "", pie: "la boda" },
-    { foto: "", pie: "domingo cualquiera" },
-    { foto: "", pie: "aventuras" },
-    { foto: "", pie: "mi lugar favorito: tú" },
-    { foto: "", pie: "juntos" },
+    { foto: "", pie: "mi Reyna" },
+    { foto: "", pie: "Gian y Andrea" },
+    { foto: "", pie: "la manada" },
+    { foto: "", pie: "nuestra casita" },
+    { foto: "", pie: "nosotros" },
   ],
 
   // ---------- FRASCO DE RAZONES ----------
   razones: [
+    "Porque fuiste mi amiga antes de ser mi amor.",
+    "Porque eres la mejor mamá que Gian y Andrea podrían tener.",
+    "Porque convertiste una casa en un hogar.",
     "Porque tu risa arregla cualquier día malo.",
     "Porque me haces querer ser mejor persona.",
     "Porque contigo el silencio también es cómodo.",
-    "Porque te acuerdas de los detalles que yo olvido.",
     "Porque eres valiente incluso cuando tienes miedo.",
-    "Porque bailas horrible y con todo el corazón.",
+    "Porque hasta los perros saben que tú eres la que manda.",
+    "Porque te conozco desde 2007 y sigues sorprendiéndome.",
+    "Porque sostienes a toda la familia y casi nunca te lo agradezco lo suficiente.",
     "Porque eres mi casa.",
     "Porque cada mañana te vuelvo a elegir.",
     "Porque me miras como si fuera suficiente.",
+    "Porque no te llamas Reyna por casualidad.",
     "Porque sigues siendo mi persona favorita.",
   ],
 
-  // ---------- CUPONES DE AMOR (el regalo) ----------
+  // ---------- VALES DE AMOR (el regalo) ----------
   cupones: [
-    { icono: "cena", titulo: "Una cena hecha por mí", detalle: "Con velas, música y postre incluido." },
+    { icono: "corona", titulo: "Un día de Reyna", detalle: "Tú mandas todo el día. Yo obedezco sin reclamar." },
+    { icono: "cena", titulo: "Una cena hecha por mí", detalle: "Con velas, música y postre. Con Gian y Andrea ya dormidos." },
+    { icono: "libro", titulo: "Una tarde solo para ti", detalle: "Yo me quedo con Gian, Andrea y los perros. Tú haces lo que quieras." },
     { icono: "masaje", titulo: "Un masaje sin apuro", detalle: "30 minutos. Sin pedir nada a cambio." },
-    { icono: "peli", titulo: "Noche de película", detalle: "Tú eliges. Sin quejas. Con cabritas." },
-    { icono: "sol", titulo: "Desayuno en la cama", detalle: "Válido cualquier domingo." },
-    { icono: "platos", titulo: "Libre de platos", detalle: "Una semana entera. Yo me encargo." },
-    { icono: "paseo", titulo: "Una cita sorpresa", detalle: "Gratis, pero planeada con mucho amor." },
+    { icono: "sol", titulo: "Desayuno en la cama", detalle: "Válido cualquier domingo. Yo me encargo del caos." },
+    { icono: "paseo", titulo: "Una cita como novios", detalle: "Solo tú y yo, como en 2011." },
   ],
 
   carta_final:
-    "Mi amor:\n\n" +
-    "Si llegaste hasta aquí, ya sabes lo que quiero decirte. " +
-    "Que no cambiaría ni un solo día, ni siquiera los difíciles, porque todos me trajeron a ti.\n\n" +
+    "Reyna:\n\n" +
+    "Te conocí en 2007, cuando éramos solo dos amigos en el colegio. " +
+    "Después la vida nos separó un rato, pero el hilo rojo se encargó de volver a juntarnos, " +
+    "y desde ese 15 de marzo de 2011 no he dejado de elegirte.\n\n" +
+    "Hoy tenemos a Gian y Andrea, que son lo mejor de los dos, una casita llena de ruido " +
+    "y tres perros que no nos dejan en paz. Tenemos una historia que todavía me sorprende.\n\n" +
     "Este año no hay restaurante ni regalo caro, pero hay algo que nunca me va a faltar para darte: " +
     "todo lo que soy.\n\n" +
-    "Gracias por elegirme. Yo te elijo hoy, mañana y todos los días que vengan.\n\n" +
-    "Feliz aniversario.",
+    "Gracias por ser mi amiga, mi novia, mi esposa y la mamá de Gian y Andrea. " +
+    "Te elijo hoy, mañana y todos los días que vengan.\n\n" +
+    "Feliz aniversario, mi Reyna.",
 
   pregunta: "¿Seguimos escribiendo esta historia juntos?",
 };

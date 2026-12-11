@@ -173,9 +173,10 @@ body::after {
 }
 #hearts-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero-inner { position: relative; z-index: 2; padding: 2rem; max-width: 760px; }
-.hero .eyebrow { color: var(--gold-soft); }
+.hero .eyebrow { color: var(--gold-soft); position: relative; top: -2.5rem; }
 .hero-title {
-  font-size: clamp(4.5rem, 14vw, 9.5rem); line-height: 1; margin: .2em 0 .1em;
+  font-size: clamp(4.5rem, 14vw, 9.5rem); line-height: 1; margin: 0 0 .1em;
+  padding: .3em .25em .1em; position: relative; z-index: 1;
   background: linear-gradient(100deg, #f7e3df 20%, var(--gold) 50%, #f7e3df 80%);
   background-size: 200% auto;
   -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -184,7 +185,7 @@ body::after {
 }
 .hero-names { font-size: clamp(1.4rem, 3.5vw, 2rem); letter-spacing: .12em; text-transform: uppercase; font-weight: 500; }
 .hero-names .amp { font-family: var(--script); text-transform: none; color: var(--gold); font-size: 1.6em; vertical-align: -.1em; margin: 0 .2em; }
-.hero-date { color: var(--gold-soft); letter-spacing: .4em; margin-top: .5rem; font-size: 1rem; }
+.hero-date { color: var(--gold-soft); letter-spacing: .25em; text-transform: uppercase; margin-top: .5rem; font-size: 1rem; }
 .hero-intro { margin: 2.2rem auto 0; max-width: 560px; font-style: italic; font-size: 1.2rem; color: rgba(255,250,242,.82); }
 .scroll-hint {
   position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); z-index: 2;

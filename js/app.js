@@ -26,13 +26,13 @@
   }
 
   /* ---------------- textos base ---------------- */
-  $("#env-to").textContent = `${D.sobre.titulo}, ${D.ella}`;
+  $("#env-to").textContent = D.sobre.titulo;
   $("#env-hint").textContent = "toca el sello para abrir";
   $("#env-letter-title").textContent = "Feliz aniversario";
   $("#env-letter-text").innerHTML = `${D.sobre.subtitulo}<br><button class="btn solid enter-btn" id="enter">entrar ♥</button>`;
   $("#name-a").textContent = D.el;
   $("#name-b").textContent = D.ella;
-  $("#hero-date").textContent = D.fechaBoda;
+  $("#hero-date").textContent = D.heroFecha;
   $("#hero-intro").textContent = D.carta_inicio;
   $("#signature").textContent = D.el;
   $("#question").textContent = D.pregunta;
@@ -116,7 +116,8 @@
     const totalMin = (now - start) / 60000;
     const beats = Math.round(totalMin * 72).toLocaleString("es-CL");
     const days = Math.floor(totalMin / 1440).toLocaleString("es-CL");
-    $("#counter-fun").innerHTML = `Son <b>${days}</b> días despertando a tu lado y unos <b>${beats}</b> latidos de mi corazón… todos tuyos.`;
+    const known = now.getFullYear() - D.conocidos;
+    $("#counter-fun").innerHTML = `Son <b>${days}</b> días siendo tuyo y unos <b>${beats}</b> latidos de mi corazón… todos para ti.<br>Y pensar que te conozco hace <b>${known}</b> años.`;
   }
   tick(); setInterval(tick, 1000);
 
@@ -310,6 +311,8 @@
       peli: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M8 5l-2 4M14 5l-2 4M20 5l-2 4"/>',
       sol: '<path d="M4 15h13v1a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 16h1.5a2.5 2.5 0 0 0 0-5H17M8 4c-1 1.5 1 2.5 0 4M12 4c-1 1.5 1 2.5 0 4"/>',
       platos: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M18 4l2-1M19 7l2 .5"/>',
+      corona: '<path d="M3 18h18M4 18L3 8l5 4 4-7 4 7 5-4-1 10"/><circle cx="12" cy="4" r=".6"/>',
+      libro: '<path d="M12 6c-2-1.5-5-2-8-1.5V19c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V4.5c-3-.5-6 0-8 1.5zM12 6v14.5"/>',
       paseo: '<path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>',
     };
     const KEY = "vales-canjeados";
