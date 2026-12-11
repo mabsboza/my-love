@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestra historia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Caveat:wght@500&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>" />
+</head>
+<body class="locked">
+
+  <!-- ============ 0. EL SOBRE ============ -->
+  <div id="envelope-screen">
+    <canvas id="intro-sparkles"></canvas>
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope">
+        <div class="env-back"></div>
+        <div class="env-letter">
+          <p class="script" id="env-letter-title"></p>
+          <p class="env-letter-text" id="env-letter-text"></p>
+        </div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <button class="seal" id="seal" aria-label="Abrir la carta">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3.1 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.2-2.4 4.3-2.4 3.6 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg>
+        </button>
+      </div>
+      <p class="envelope-to script" id="env-to"></p>
+      <p class="envelope-hint" id="env-hint"></p>
+    </div>
+  </div>
+
+  <!-- botón de música -->
+  <button id="music-btn" class="music-btn hidden" aria-label="Música">
+    <span class="bars"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <audio id="song" loop></audio>
+
+  <!-- ============ 1. PORTADA ============ -->
+  <header id="hero" class="hero">
+    <canvas id="hearts-canvas"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow">un pequeño museo de</p>
+      <h1 class="script hero-title">Nuestra historia</h1>
+      <p class="hero-names"><span id="name-a"></span> <span class="amp">&amp;</span> <span id="name-b"></span></p>
+      <p class="hero-date" id="hero-date"></p>
+      <p class="hero-intro" id="hero-intro"></p>
+    </div>
+    <a href="#contador" class="scroll-hint">
+      <span>desliza</span>
+      <svg viewBox="0 0 24 24"><path d="M12 4v16m0 0l-6-6m6 6l6-6"/></svg>
+    </a>
+  </header>
+
+  <main>
+    <!-- ============ 2. CONTADOR ============ -->
+    <section id="contador" class="section counter-section">
+      <p class="eyebrow reveal">desde aquel día llevamos</p>
+      <div class="counter reveal" id="counter">
+        <div><b data-k="y">0</b><span>años</span></div>
+        <div><b data-k="mo">0</b><span>meses</span></div>
+        <div><b data-k="d">0</b><span>días</span></div>
+        <div><b data-k="h">0</b><span>horas</span></div>
+        <div><b data-k="mi">0</b><span>minutos</span></div>
+        <div><b data-k="s">0</b><span>segundos</span></div>
+      </div>
+      <p class="counter-sub reveal">…y cada uno de esos segundos <em>valió la pena</em>.</p>
+      <p class="counter-fun reveal" id="counter-fun"></p>
+    </section>
+
+    <!-- ============ 3. EL HILO ROJO ============ -->
+    <section id="historia" class="section story-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">capítulo por capítulo</p>
+        <h2 class="script">El hilo rojo</h2>
+        <p class="legend">Dice una leyenda que las personas destinadas a encontrarse están unidas por un hilo rojo invisible.
+          Puede estirarse, enredarse… pero nunca romperse. Este es el nuestro.</p>
+      </div>
+      <div class="timeline" id="timeline">
+        <svg class="thread" id="thread" preserveAspectRatio="none"><path id="thread-path"/></svg>
+      </div>
+    </section>
+
+    <!-- ============ 4. CONSTELACIÓN ============ -->
+    <section id="constelacion" class="section sky-section">
+      <canvas id="stars-bg"></canvas>
+      <div class="section-head reveal light">
+        <p class="eyebrow">si miras con atención</p>
+        <h2 class="script">Nuestra constelación</h2>
+        <p class="legend">Cada estrella es un pequeño momento. Tócalas para encenderlas.</p>
+      </div>
+      <div class="constellation-wrap">
+        <svg id="constellation" viewBox="0 0 400 360"></svg>
+        <div class="star-card" id="star-card"><p></p></div>
+      </div>
+      <p class="sky-progress" id="sky-progress"></p>
+    </section>
+
+    <!-- ============ 5. GALERÍA ============ -->
+    <section id="galeria" class="section gallery-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">fotos sobre la mesa</p>
+        <h2 class="script">Nuestros retratos</h2>
+        <p class="legend">Arrástralas, desordénalas, tócalas para verlas de cerca.</p>
+      </div>
+      <div class="table" id="photo-table"></div>
+    </section>
+
+    <!-- ============ 6. FRASCO ============ -->
+    <section id="frasco" class="section jar-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">un frasco lleno de</p>
+        <h2 class="script">Razones por las que te amo</h2>
+      </div>
+      <div class="jar-area">
+        <button class="jar" id="jar" aria-label="Sacar una razón">
+          <div class="jar-lid"></div>
+          <div class="jar-body">
+            <div class="jar-papers" id="jar-papers"></div>
+            <div class="jar-label script">te amo<br><small>porque…</small></div>
+          </div>
+        </button>
+        <div class="note" id="note">
+          <span class="note-num" id="note-num"></span>
+          <p id="note-text">Toca el frasco y saca un papelito.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. CUPONES ============ -->
+    <section id="cupones" class="section coupons-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">tu regalo de aniversario</p>
+        <h2 class="script">Vales de amor</h2>
+        <p class="legend">No vienen envueltos, pero vienen con garantía de por vida.
+          Toca uno cuando quieras canjearlo y yo cumplo.</p>
+      </div>
+      <div class="coupons" id="coupons"></div>
+    </section>
+
+    <!-- ============ 8. CARTA ============ -->
+    <section id="carta" class="section letter-section">
+      <div class="paper reveal">
+        <div class="typed" id="typed"></div>
+        <p class="signature script" id="signature"></p>
+      </div>
+    </section>
+
+    <!-- ============ 9. LA PREGUNTA ============ -->
+    <section id="pregunta" class="section question-section">
+      <h2 class="script question" id="question"></h2>
+      <div class="answers" id="answers">
+        <button class="btn yes" id="yes">Sí, para siempre</button>
+        <button class="btn no" id="no">No</button>
+      </div>
+      <div class="final" id="final">
+        <p class="script">Entonces…</p>
+        <p class="final-big">continuará <span class="heart">♥</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    hecho a mano, sin presupuesto y con todo el amor del mundo · <span id="footer-year"></span>
+  </footer>
+
+  <!-- lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner" id="lightbox-inner"></div>
+  </div>
+
+  <canvas id="burst"></canvas>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
