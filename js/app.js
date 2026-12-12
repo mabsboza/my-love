@@ -375,13 +375,15 @@
       started = true; io.disconnect();
       const text = D.carta_final;
       let i = 0;
+      // tocar la carta la termina de golpe
+      el.closest(".paper").addEventListener("click", () => { i = text.length - 1; });
       const cursor = '<span class="cursor"></span>';
       (function type() {
         i++;
         el.innerHTML = escapeHtml(text.slice(0, i)) + cursor;
         if (i < text.length) {
           const ch = text[i - 1];
-          setTimeout(type, reduced ? 0 : ch === "\n" ? 380 : ".,:".includes(ch) ? 220 : 28 + Math.random() * 40);
+          setTimeout(type, reduced ? 0 : ch === "\n" ? 320 : ".,:…".includes(ch) ? 180 : 18 + Math.random() * 22);
         } else {
           setTimeout(() => $("#signature").classList.add("show"), 400);
         }

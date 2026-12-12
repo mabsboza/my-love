@@ -162,15 +162,25 @@ const DATA = {
 
   carta_final:
     "Reyna:\n\n" +
-    "Te conocí en 2007, cuando éramos solo dos amigos en el colegio. " +
-    "Después la vida nos separó un rato, pero el hilo rojo se encargó de volver a juntarnos, " +
-    "y desde ese 15 de marzo de 2011 no he dejado de elegirte.\n\n" +
-    "Hoy tenemos a Gian y Andrea, que son lo mejor de los dos, una casita llena de ruido " +
-    "y tres perros que no nos dejan en paz. Tenemos una historia que todavía me sorprende.\n\n" +
-    "Este año no hay restaurante ni regalo caro, pero hay algo que nunca me va a faltar para darte: " +
-    "todo lo que soy.\n\n" +
+    "Hay cosas que uno no sabe que está viviendo hasta mucho después. En 2007 eras solo mi amiga del colegio, " +
+    "y yo no tenía idea de que estaba conociendo a la persona más importante de mi vida.\n\n" +
+    "Después la vida nos separó. Cada uno tomó su camino, y por un tiempo fuimos apenas un recuerdo el uno para el otro. " +
+    "Pero el hilo rojo nunca se soltó. Se estiró todo lo que pudo… y un día nos volvió a poner frente a frente.\n\n" +
+    "El 15 de marzo de 2011 dejé de ser tu amigo para empezar a ser tuyo. " +
+    "Y un 12 de diciembre te prometí para siempre, sin saber lo corta que se iba a quedar esa palabra.\n\n" +
+    "Desde entonces me lo has dado todo: una casita amarilla que se volvió hogar, tres perros que nos llenan la vida " +
+    "de pelos y alegría, y a Gian y Andrea, lo mejor que hemos hecho juntos. Te he visto ser fuerte mil veces. " +
+    "Te vi en ese hospital, agotada, y aun así sonriendo con nuestra hija en el pecho. " +
+    "Y en cada uno de esos momentos me volví a enamorar de ti.\n\n" +
+    "Este año no tengo para llevarte a un restaurante elegante ni para comprarte algo caro. " +
+    "Y me dolió, no te voy a mentir. Pero sé que esto es solo una etapa: las cosas van a mejorar, " +
+    "y te prometo que vendrán muchas cenas, escapadas y momentos especiales para los dos, más seguido de lo que imaginas. " +
+    "Mientras tanto, te doy lo más valioso que tengo, lo que no se compra: todo lo que soy, y todo lo que hemos sido.\n\n" +
+    "Si tuviera que empezar de nuevo, volvería a ese colegio, a esos años lejos, a cada día difícil… " +
+    "solo por llegar otra vez a ti.\n\n" +
     "Gracias por ser mi amiga, mi novia, mi esposa y la mamá de Gian y Andrea. " +
-    "Te elijo hoy, mañana y todos los días que vengan.\n\n" +
+    "Gracias por quedarte. Gracias por elegirme.\n\n" +
+    "Te elijo hoy, mañana y todos los días que me queden.\n\n" +
     "Feliz aniversario, mi Reyna.",
 
   pregunta: "¿Seguimos escribiendo esta historia juntos?",
