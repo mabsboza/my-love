@@ -44,9 +44,8 @@ const DATA = {
       texto:
         "Nos conocimos en el colegio. Éramos solo amigos… o eso creíamos. " +
         "Ninguno de los dos sabía que el hilo rojo ya estaba atado.",
-      foto: "",
-      nota: "2007", notaSub: "dos amigos en el colegio",
-      pie: "donde todo empezó",
+      foto: "fotos/mayo-2011.jpg", pos: "50% 25%",
+      pie: "dos amigos",
     },
     {
       fecha: "Después del colegio",
@@ -55,10 +54,8 @@ const DATA = {
         "Terminamos la escuela y la vida nos llevó por caminos distintos. Nos distanciamos. " +
         "Pero el hilo rojo puede estirarse, enredarse… y nunca romperse. " +
         "Un día volvimos a encontrarnos, todavía como amigos.",
-      fotos: [
-        { foto: "fotos/mayo-2011.jpg", pos: "50% 25%", pie: "solo amigos" },
-        { foto: "fotos/marzo-2012.jpg", pos: "50% 40%", pie: "todavía amigos" },
-      ],
+      foto: "fotos/marzo-2012.jpg", pos: "50% 40%",
+      pie: "todavía amigos",
     },
     {
       fecha: "15 de marzo de 2011",
@@ -66,8 +63,7 @@ const DATA = {
       texto:
         "Dejamos de ser amigos para ser novios. Ese día empezó la mejor decisión de mi vida, " +
         "y todavía la sigo tomando todos los días.",
-      foto: "",
-      nota: "15 · 03", notaSub: "el día que todo cambió",
+      foto: "fotos/noche-flores.jpg", pos: "50% 45%",
       pie: "el comienzo de nosotros",
     },
     {
@@ -129,7 +125,6 @@ const DATA = {
     { foto: "fotos/noche-antorcha.jpg", pos: "50% 40%", pie: "nuestros primeros años" },
     { foto: "fotos/mascarillas.jpg", formato: "ancho", pie: "noches de spa en casa" },
     { foto: "fotos/selfie-bn.jpg", formato: "ancho", pie: "tú y yo" },
-    { foto: "fotos/noche-flores.jpg", pos: "50% 45%", pie: "esa noche de flores" },
     { foto: "fotos/esperando-andrea.jpg", formato: "alto", pos: "50% 20%", pie: "esperando a Andrea" },
     { foto: "fotos/primer-abrazo.jpg", formato: "alto", pos: "50% 45%", pie: "hola, Andrea" },
     { foto: "fotos/dulce-espera.jpg", formato: "alto", pos: "50% 15%", pie: "dulce espera" },
