@@ -91,7 +91,7 @@ const DATA = {
         "Gian y Andrea, que son lo mejor de los dos, y tres perros, porque el amor ya no nos cabía. " +
         "Una casa llena de ruido, de pelos y de risas. No la cambiaría por nada.",
       fotos: [
-        { foto: "fotos/esperando-andrea.jpg", formato: "alto", pos: "50% 20%", pie: "Andrea en camino" },
+        { foto: "fotos/familia-casa.jpg", formato: "ancho", pos: "50% 55%", pie: "nuestra familia" },
         { foto: "fotos/perritos.jpg", formato: "alto", pos: "50% 45%", pie: "+ la manada" },
       ],
     },
@@ -126,6 +126,7 @@ const DATA = {
     { foto: "fotos/mascarillas.jpg", formato: "ancho", pie: "noches de spa en casa" },
     { foto: "fotos/selfie-bn.jpg", formato: "ancho", pie: "tú y yo" },
     { foto: "fotos/playa.jpg", formato: "ancho", pie: "contigo, cualquier lugar" },
+    { foto: "fotos/esperando-andrea.jpg", formato: "alto", pos: "50% 20%", pie: "Andrea en camino" },
     { foto: "fotos/primer-abrazo.jpg", formato: "alto", pos: "50% 45%", pie: "hola, Andrea" },
     { foto: "fotos/dulce-espera.jpg", formato: "alto", pos: "50% 15%", pie: "dulce espera" },
     { foto: "fotos/mama.jpg", formato: "alto", pos: "50% 30%", pie: "Gian y mamá" },
