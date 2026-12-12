@@ -91,7 +91,7 @@ const DATA = {
         "Gian y Andrea, que son lo mejor de los dos, y tres perros, porque el amor ya no nos cabía. " +
         "Una casa llena de ruido, de pelos y de risas. No la cambiaría por nada.",
       fotos: [
-        { foto: "fotos/familia-navidad.jpg", formato: "ancho", pos: "50% 45%", pie: "los cuatro" },
+        { foto: "fotos/esperando-andrea.jpg", formato: "alto", pos: "50% 20%", pie: "Andrea en camino" },
         { foto: "fotos/perritos.jpg", formato: "alto", pos: "50% 45%", pie: "+ la manada" },
       ],
     },
@@ -101,8 +101,8 @@ const DATA = {
       texto:
         "Casi veinte años desde que te conocí y todavía me ganas el corazón cada día. " +
         "Lo mejor de nuestra historia aún no está escrito.",
-      foto: "fotos/playa.jpg", formato: "ancho",
-      pie: "continuará",
+      foto: "fotos/familia-navidad.jpg", formato: "ancho", pos: "50% 45%",
+      pie: "los cuatro… continuará",
     },
   ],
 
@@ -125,10 +125,10 @@ const DATA = {
     { foto: "fotos/noche-antorcha.jpg", pos: "50% 40%", pie: "nuestros primeros años" },
     { foto: "fotos/mascarillas.jpg", formato: "ancho", pie: "noches de spa en casa" },
     { foto: "fotos/selfie-bn.jpg", formato: "ancho", pie: "tú y yo" },
-    { foto: "fotos/esperando-andrea.jpg", formato: "alto", pos: "50% 20%", pie: "esperando a Andrea" },
+    { foto: "fotos/playa.jpg", formato: "ancho", pie: "contigo, cualquier lugar" },
     { foto: "fotos/primer-abrazo.jpg", formato: "alto", pos: "50% 45%", pie: "hola, Andrea" },
     { foto: "fotos/dulce-espera.jpg", formato: "alto", pos: "50% 15%", pie: "dulce espera" },
-    { foto: "fotos/mama.jpg", formato: "alto", pos: "50% 30%", pie: "Andrea y mamá" },
+    { foto: "fotos/mama.jpg", formato: "alto", pos: "50% 30%", pie: "Gian y mamá" },
   ],
 
   // ---------- FRASCO DE RAZONES ----------
